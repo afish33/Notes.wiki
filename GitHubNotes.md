@@ -1,0 +1,4 @@
+        - Use git Push to push update to wiki
+        - use git status before pushing
+        - use git Pull to pull updates from wiki  
+        - always do before changing anything within repository
