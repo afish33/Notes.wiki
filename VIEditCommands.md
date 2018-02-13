@@ -1,0 +1,5 @@
+        - Use DD to delete line selected 
+        - Use escape U to undo delete
+        - use I to edit within VI edit
+        - use escape then wq to save and exit
+        - use escape then q to exit without saving
