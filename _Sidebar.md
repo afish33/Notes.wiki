@@ -1,6 +1,6 @@
   * [Home](./home)
   * [Cybrary](./Cybrary)
-    * [Cybrary Links](./Cybrary links)
+    * [Cybrary_Links](./Cybrary_links)
     * [](./)
     * [](./)
     * [](./)
