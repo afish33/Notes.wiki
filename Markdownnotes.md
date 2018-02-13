@@ -1,0 +1,2 @@
+        - Click and drag picture into issues tab to get picture url 
+        - Macdown can be used to see a side by side view 
